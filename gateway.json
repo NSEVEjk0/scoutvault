@@ -1,7 +1,7 @@
 {
-  "endpoint": "https://api.trycloudflare.com",
+  "endpoint": "https://sullivan-hostels-defensive-cookbook.trycloudflare.com",
   "programId": "Bs6t2UmHXvxE3WF1upyXTpSkehhUxin7wzZt1c2G8MNV",
-  "updatedAt": "2026-12-03T06:58:26.015210+00:00",
+  "updatedAt": "2026-12-03T06:58:56.602381+00:00",
   "localDemo": {
     "enabled": false,
     "retiredAt": "2026-11-21T02:44:28.413Z",
