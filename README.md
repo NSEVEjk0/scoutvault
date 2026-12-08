@@ -59,4 +59,4 @@ node --env-file=../.local/local-test.env index.mjs
 
 From the repository root, start `SCOUTVAULT_API_PROXY=http://127.0.0.1:45580 npm run dev`. For checks and Android packaging, see [Validation](docs/validation.md) and [Hosting](docs/infrastructure.md). Keep the generated `.local/` files private.
 
-[MIT license](LICENSE) · [Dev3Pack checklist](docs/submission.md)
+[MIT license](LICENSE)
