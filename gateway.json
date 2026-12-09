@@ -1,7 +1,7 @@
 {
-  "endpoint": "https://efforts-joy-precisely-cyber.trycloudflare.com",
+  "endpoint": "https://api.trycloudflare.com",
   "programId": "Bs6t2UmHXvxE3WF1upyXTpSkehhUxin7wzZt1c2G8MNV",
-  "updatedAt": "2026-12-05T03:06:58.378121+00:00",
+  "updatedAt": "2026-12-09T07:01:30.490751+00:00",
   "localDemo": {
     "enabled": false,
     "retiredAt": "2026-11-21T02:44:28.413Z",
